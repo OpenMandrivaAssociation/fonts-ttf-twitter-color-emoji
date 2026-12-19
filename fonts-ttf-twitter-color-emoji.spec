@@ -7,7 +7,7 @@ Source2: https://github.com/13rac1/scfbuild/archive/refs/heads/master.tar.gz#/sc
 # Based on comments on https://github.com/googlefonts/noto-emoji/issues/36
 Source3: twitter-color-emoji.conf
 Summary: Color and Black-and-White Twitter emoji fonts
-URL: https://twemoji.twitter.com/
+URL: https://github.com/13rac1/twemoji-color-font
 License: CC-BY-4.0
 Group: Fonts
 BuildRequires: fonttools
